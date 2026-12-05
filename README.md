@@ -1,57 +1,41 @@
-# AI studies / Estudos de IA
+# AI Study
 
-[English](#english) | [Português](#português)
+[Português](README.pt-BR.md)
 
-## English
+I use AI every day, but I never really studied how it works. I want to understand it well enough to get good results from it: how models work, how to prompt them, how agents, MCP, skills and subagents fit together, and how to set up review agents that check tests and security while I work.
 
-I want to understand how AI works well enough to use it every day: to design and build websites, including 3D and animation, and to set up agents that check tests and security while I work. This repository holds my notes, templates and experiments.
+I also want to use AI to build websites with 3D and animation that don't look generic. The back end stays my responsibility. I decide the rules and the structure, and AI helps with the first version of the code and with the frontend. Reviewing what it produces is part of the study.
 
-The back end stays my responsibility. I decide the rules and the structure, and AI helps with the first version of the code and with the frontend. Part of this repository is about the habit of reviewing what AI produces.
+This repository is where I keep my notes from that.
 
-### Structure
+## How it's organized
 
-```text
-ai-study/
-├── notes/
-│   ├── fundamentals/       how models work, prompting, limits
-│   ├── agents/             tools, MCP, skills, subagents, review agents
-│   └── ai-assisted-web/    design briefs, business rules, 3D, animation
-├── templates/              project instructions, design brief, business rules brief
-├── examples/               MCP setups, skills, agents and 3D experiments
-├── ROADMAP.md
-└── JOURNAL.md
-```
+Notes live in `notes/`, split into three areas: `fundamentals`, `agents` and `ai-assisted-web`. Each topic has its own numbered folder inside its area, in the order I studied it, so a number only exists once I actually studied the topic. Every folder has the same note in two languages: `.en.md` for English and `.pt-BR.md` for Portuguese.
 
-### How I use it
+The `examples/` folder is for the things I build while studying.
 
-1. Pick the next topic in ROADMAP.md.
-2. Write the note in my own words, then test the idea in a small experiment.
-3. Move what works into templates/, so the next project starts with it.
-4. Add an entry to JOURNAL.md and commit.
+The list of topics I plan to study is in [ROADMAP.md](ROADMAP.md).
 
-## Português
+## Notes
 
-Quero entender como a IA funciona o bastante pra usar todo dia: projetar e construir sites, incluindo 3D e animação, e montar agentes que checam testes e segurança enquanto eu trabalho. Este repositório guarda minhas anotações, templates e experimentos.
+### Fundamentals
 
-O back-end continua sendo responsabilidade minha. Eu decido as regras e a estrutura, e a IA ajuda com a primeira versão do código e com o frontend. Uma parte deste repositório é sobre o hábito de revisar o que a IA produz.
+| # | Topic | English | Português |
+|---|---|---|---|
 
-### Estrutura
+### Agents
 
-```text
-ai-study/
-├── notes/
-│   ├── fundamentals/       como os modelos funcionam, prompts, limites
-│   ├── agents/             ferramentas, MCP, skills, subagentes, agentes de revisão
-│   └── ai-assisted-web/    briefings de design, regras de negócio, 3D, animação
-├── templates/              instruções do projeto, briefing de design, briefing de regras de negócio
-├── examples/               configurações de MCP, skills, agentes e experimentos 3D
-├── ROADMAP.md
-└── JOURNAL.md
-```
+| # | Topic | English | Português |
+|---|---|---|---|
 
-### Como eu uso
+### AI-assisted web
 
-1. Escolho o próximo tópico no ROADMAP.md.
-2. Escrevo a anotação com minhas palavras e testo a ideia num experimento pequeno.
-3. O que funciona vai pra templates/, pra o próximo projeto já começar com isso.
-4. Adiciono uma entrada no JOURNAL.md e faço o commit.
+| # | Topic | English | Português |
+|---|---|---|---|
+
+## How I study
+
+I watch or read something about the topic, write the notes in my own words, and then review them to fix what I got wrong. When I can, I connect the topic to my own projects, like [LocTis](https://github.com/felipebsa/LocTis) and [Nippon-System](https://github.com/felipebsa/Nippon-System).
+
+## References
+
