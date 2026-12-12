@@ -2,7 +2,7 @@
 
 [English](ROADMAP.md)
 
-Os temas que eu quero estudar, por área e nível. Ordem sugerida: fundamentos primeiro, depois agentes, depois web com IA, deixando 3D e animação pro final. Eu marco o tema quando estudo e escrevo a anotação.
+Os temas que eu quero estudar, por área e nível. Ordem sugerida: fundamentos, construção, RAG, evals e produção. Dev com IA eu estudo quando precisar, e carreira vai em paralelo com tudo, principalmente o inglês falado. Eu marco o tema quando estudo e escrevo a anotação.
 
 ## Fundamentos
 
@@ -25,21 +25,134 @@ Os temas que eu quero estudar, por área e nível. Ordem sugerida: fundamentos p
 
 - [ ] Escolhendo um modelo
   - Quando um modelo menor e mais rápido já basta?
-  - Como o custo cresce com o tamanho do contexto?
+  - Quais limites de um modelo pesam na minha tarefa?
   - Como comparo dois modelos numa tarefa minha?
+- [ ] Embeddings e similaridade
+  - O que é um embedding?
+  - Como se mede a similaridade entre dois textos?
+  - Quando parecido não quer dizer relevante?
+- [ ] Custo e latência
+  - Como o preço de uma chamada é calculado?
+  - Como o custo cresce com o tamanho do contexto?
+  - O que deixa a resposta lenta e o que dá pra mudar?
 
-## Agentes
+## Construção
 
 ### Nível 1: básico
 
-- [ ] O que é um agente
-  - Como é o loop de um agente, passo a passo?
-  - Qual a diferença entre um chat e um agente?
-  - Onde os agentes mais falham?
-- [ ] Ferramentas e function calling
-  - Como uma ferramenta é descrita pro modelo?
-  - Quem executa a ferramenta, o modelo ou o meu código?
+- [ ] Chamando uma API de LLM
+  - O que vai no system prompt e o que vai nas mensagens?
+  - O que muda no meu código quando a resposta vem em streaming?
+  - Quais erros eu tento de novo e quais não?
+- [ ] Saída estruturada e validação
+  - Como peço a saída num formato fixo?
+  - Como valido o que volta?
+  - O que meu código faz quando a validação falha?
+
+### Nível 2: intermediário
+
+- [ ] Tool calling e o loop do agente
+  - Como uma ferramenta é descrita pro modelo, e quem executa, o modelo ou o meu código?
+  - Como é o loop de um agente, passo a passo, e quando ele para?
   - Como lido com uma ferramenta que falha?
+
+### Nível 3: avançado
+
+- [ ] Frameworks de orquestração versus código simples
+  - O que o LangChain e o LangGraph fazem por mim?
+  - O que eles escondem que eu preciso ver quando algo quebra?
+  - Quando código simples já basta?
+
+## RAG
+
+### Nível 1: básico
+
+- [ ] Chunking e embeddings
+  - Como divido um documento sem perder o sentido?
+  - Como o tamanho do chunk muda o que é recuperado?
+  - Como escolho um modelo de embedding?
+
+### Nível 2: intermediário
+
+- [ ] Banco vetorial e busca híbrida
+  - O que um banco vetorial guarda e busca?
+  - O que a busca por palavra acha que a busca vetorial perde?
+  - Como os dois resultados são combinados?
+- [ ] Depurando uma resposta errada: recuperação ou geração
+  - O trecho certo foi recuperado?
+  - Se foi, por que o modelo não usou?
+  - O que eu registro em log pra responder essas duas perguntas?
+
+### Nível 3: avançado
+
+- [ ] Reranking e reescrita de consulta
+  - O que um reranker muda nos resultados?
+  - Quando reescrever a pergunta ajuda?
+  - Quanto esses passos somam em custo e latência?
+
+## Evals
+
+### Nível 1: básico
+
+- [ ] Montando um conjunto de avaliação
+  - De onde saem as perguntas de teste?
+  - O que conta como resposta certa?
+  - Quantos casos já bastam pra começar?
+
+### Nível 2: intermediário
+
+- [ ] Avaliando recuperação e geração separadamente
+  - Quais medidas me dizem se a recuperação funcionou?
+  - Como julgo uma resposta quando tem mais de um jeito certo de escrever?
+  - Quando um modelo pode ser o juiz, e como confiro o juiz?
+- [ ] Testes de regressão de prompts
+  - O que eu rodo depois de mudar um prompt?
+  - Como lido com respostas que mudam entre uma execução e outra?
+  - Como transformo um bug em caso de teste?
+
+### Nível 3: avançado
+
+- [ ] Decidindo se uma mudança é segura pra entrar em produção
+  - Quais números não podem piorar?
+  - O que faço quando um melhora e outro cai?
+  - Como confiro a mudança depois que ela tá no ar?
+
+## Produção
+
+CI/CD geral e segredos ficam na área Entrega do [web-business-study](https://github.com/felipebsa/web-business-study/blob/main/ROADMAP.pt-BR.md#entrega).
+
+### Nível 1: básico
+
+- [ ] Servindo com FastAPI
+  - O que o async muda quando a aplicação fica esperando o modelo?
+  - Como mando a resposta em streaming pro cliente?
+  - Como trato timeout e erro do provedor?
+- [ ] Docker
+  - Qual a diferença entre imagem e container?
+  - O que vai no Dockerfile do meu serviço?
+  - Como deixo as chaves fora da imagem?
+
+### Nível 2: intermediário
+
+- [ ] Deploy de um serviço de IA
+  - Onde dá pra hospedar um serviço que responde em streaming?
+  - Como limito o uso pra conta não disparar?
+  - Como volto atrás numa mudança ruim de modelo ou de prompt?
+- [ ] Observabilidade: logs, traces, custo e latência
+  - O que eu registro em cada requisição?
+  - Como acompanho uma requisição por todos os passos dela?
+  - Como percebo que o custo ou a latência subiu?
+
+### Nível 3: avançado
+
+- [ ] Segurança específica de IA
+  - O que é prompt injection e de onde ela pode vir?
+  - Qual é o mínimo de acesso que um agente precisa?
+  - Quais ações precisam da aprovação de uma pessoa?
+
+## Dev com IA
+
+Essa área é sobre agentes como ferramenta de desenvolvimento. CI, segredos e deploy ficam na área Entrega do [web-business-study](https://github.com/felipebsa/web-business-study/blob/main/ROADMAP.pt-BR.md#entrega).
 
 ### Nível 2: intermediário
 
@@ -67,41 +180,33 @@ Os temas que eu quero estudar, por área e nível. Ordem sugerida: fundamentos p
   - Como mantenho segredos longe do agente?
   - Como reviso uma mudança grande antes de fazer merge?
 
-## Web com IA
+## Carreira
 
 ### Nível 1: básico
 
-- [ ] Fazendo o briefing de design pra IA
-  - Que detalhes deixam um briefing específico: paleta, tipografia, referências, tom?
-  - Como descrevo o negócio e os clientes dele?
-  - Como registro as decisões pra próxima sessão seguir?
+- [ ] Portfólio e README de projeto
+  - O que a pessoa precisa entender em um minuto?
+  - Como mostro o que eu construí e o que eu decidi?
+  - Como escrevo sobre o que quebrou?
+- [ ] Explicando um projeto de ponta a ponta
+  - Que problema ele resolve e pra quem?
+  - Que decisões eu tomei e por quê?
+  - O que eu faria diferente?
 
 ### Nível 2: intermediário
 
-- [ ] Evitando o visual genérico de IA
-  - Que layouts e frases fazem um site parecer gerado?
-  - Como fotos reais, texto real e uma paleta rígida mudam o resultado?
-  - Como dou referências pra IA seguir?
-- [ ] Revisando o que a IA produz
-  - Qual é o meu checklist de revisão de código frontend?
-  - Como confiro o resultado no celular e numa conexão lenta?
-  - Como verifico que o site continua funcionando depois de uma edição da IA?
-- [ ] Capturando regras de negócio
-  - Que perguntas revelam as regras de um negócio?
-  - Como escrevo uma regra pra ela virar um teste?
-  - Quais regras ficam no back-end e quais ficam na tela?
+- [ ] Inglês falado, com prática toda semana
+  - Consigo apresentar um projeto em voz alta sem ler?
+  - Quais palavras eu sempre travo?
+  - Consigo pedir pra repetirem ou explicarem uma pergunta?
+- [ ] Achando vagas remotas e me candidatando
+  - Como filtro vagas LATAM e worldwide?
+  - Como sei se a empresa contrata do Brasil?
+  - Como acompanho as candidaturas e as respostas?
 
 ### Nível 3: avançado
 
-- [ ] 3D na web
-  - O que são cena, câmera, mesh e luz?
-  - O que o React Three Fiber adiciona em cima do Three.js?
-  - Como carrego um modelo 3D e mantenho ele leve?
-- [ ] Animação com GSAP e CSS
-  - Quando o CSS já basta?
-  - Como funciona a animação guiada por scroll?
-  - Como evito animação travando?
-- [ ] Orçamento de performance pra 3D
-  - Como carrego o 3D só quando precisa?
-  - Quais tamanhos de arquivo são aceitáveis numa página de cliente?
-  - Qual é o plano B quando o aparelho não consegue renderizar a cena?
+- [ ] Entrevista de design de sistema de IA
+  - Que perguntas eu faço antes de propor um desenho?
+  - Como explico as trocas entre qualidade, custo e latência?
+  - Como digo como eu avaliaria e monitoraria o sistema?

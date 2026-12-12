@@ -2,19 +2,29 @@
 
 [English](README.md)
 
-Eu uso IA todo dia, mas nunca estudei de verdade como ela funciona. Quero entender o bastante pra tirar bons resultados dela: como os modelos funcionam, como fazer prompt, como agentes, MCP, skills e subagentes se encaixam, e como montar agentes de revisão que checam testes e segurança enquanto eu trabalho.
+Eu uso IA todo dia, mas nunca estudei de verdade como ela funciona. Meu objetivo agora é me preparar pra vagas remotas de AI engineer júnior em empresas internacionais que contratam do Brasil.
 
-Também quero usar IA pra construir sites com 3D e animação que não pareçam genéricos. O back-end continua sendo responsabilidade minha. Eu decido as regras e a estrutura, e a IA ajuda com a primeira versão do código e com o frontend. Revisar o que ela produz faz parte do estudo.
+Pra chegar lá eu quero aprender a construir produtos com IA: chamar LLM por API, RAG, agentes, evals e colocar tudo isso em produção.
 
 Esse repositório é onde eu guardo as minhas anotações disso.
 
 ## Como tá organizado
 
-As anotações ficam em `notes/`, divididas em três áreas: `fundamentals`, `agents` e `ai-assisted-web`. Cada tema tem sua própria pasta numerada dentro da área, na ordem em que eu estudei, então o número só existe depois que eu estudo o tema de verdade. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
+As anotações ficam em `notes/`, divididas em sete áreas: `fundamentals`, `building`, `rag`, `evals`, `production`, `ai-assisted-dev` e `career`. Cada tema tem sua própria pasta numerada dentro da área, na ordem em que eu estudei, então o número só existe depois que eu estudo o tema de verdade. Toda pasta tem a mesma anotação em dois idiomas: `.en.md` pra inglês e `.pt-BR.md` pra português.
 
-A pasta `examples/` é pras coisas que eu construo enquanto estudo.
+A `ai-assisted-dev` é uma área menor, sobre usar agentes como ferramenta de desenvolvimento.
 
-A lista dos temas que eu quero estudar tá no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md).
+A lista dos temas que eu quero estudar tá no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.md). Os temas sobre fazer sites com IA tão saindo desse repositório, e o [MIGRATION.pt-BR.md](MIGRATION.pt-BR.md) mostra pra onde cada um vai.
+
+## Projetos
+
+A pasta `examples/` é pras coisas que eu construo enquanto estudo. Todo projeto precisa terminar publicado e funcionando.
+
+| Projeto | Status |
+|---|---|
+| [Funcionalidade de IA no protótipo da central de serviços](examples/service-hub-ai-feature/README.pt-BR.md) | planejado |
+| [App de RAG público com conjunto de avaliação](examples/public-rag-app/README.pt-BR.md) | planejado |
+| [Agente com tool calling](examples/tool-calling-agent/README.pt-BR.md) | planejado |
 
 ## Anotações
 
@@ -23,12 +33,32 @@ A lista dos temas que eu quero estudar tá no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.m
 | # | Tema | English | Português |
 |---|---|---|---|
 
-### Agentes
+### Construção
 
 | # | Tema | English | Português |
 |---|---|---|---|
 
-### Web com IA
+### RAG
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Evals
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Produção
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Dev com IA
+
+| # | Tema | English | Português |
+|---|---|---|---|
+
+### Carreira
 
 | # | Tema | English | Português |
 |---|---|---|---|
@@ -38,4 +68,3 @@ A lista dos temas que eu quero estudar tá no [ROADMAP.pt-BR.md](ROADMAP.pt-BR.m
 Eu assisto ou leio alguma coisa sobre o tema, escrevo as anotações com as minhas palavras e depois reviso pra corrigir o que entendi errado. Quando dá, eu ligo o tema com os meus próprios projetos, tipo o [LocTis](https://github.com/felipebsa/LocTis) e o [Nippon-System](https://github.com/felipebsa/Nippon-System).
 
 ## Referências
-
