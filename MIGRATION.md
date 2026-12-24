@@ -8,10 +8,10 @@ There are no written notes in this area, only roadmap topics. The questions unde
 
 | Topic | Destination | Written note |
 |---|---|---|
-| Briefing the AI for design | [frontend-study](https://github.com/felipebsa/frotend-study) | none |
-| Avoiding the generic AI look | [frontend-study](https://github.com/felipebsa/frotend-study) | none |
-| Reviewing AI output (frontend) | [frontend-study](https://github.com/felipebsa/frotend-study) | none |
-| 3D on the web | [frontend-study](https://github.com/felipebsa/frotend-study) | none |
-| Animation with GSAP and CSS | [frontend-study](https://github.com/felipebsa/frotend-study) | none |
-| Performance budget for 3D | [frontend-study](https://github.com/felipebsa/frotend-study) | none |
+| Briefing the AI for design | [frontend-study](https://github.com/felipebsa/frontend-study) | none |
+| Avoiding the generic AI look | [frontend-study](https://github.com/felipebsa/frontend-study) | none |
+| Reviewing AI output (frontend) | [frontend-study](https://github.com/felipebsa/frontend-study) | none |
+| 3D on the web | [frontend-study](https://github.com/felipebsa/frontend-study) | none |
+| Animation with GSAP and CSS | [frontend-study](https://github.com/felipebsa/frontend-study) | none |
+| Performance budget for 3D | [frontend-study](https://github.com/felipebsa/frontend-study) | none |
 | Capturing business rules | [web-business-study](https://github.com/felipebsa/web-business-study), Selling area | none |
